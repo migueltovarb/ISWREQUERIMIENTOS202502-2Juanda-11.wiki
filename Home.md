@@ -35,6 +35,10 @@ Diseñar e implementar una plataforma web para el control de préstamos y devolu
 
 Toda la documentación formal del sistema, incluyendo la Especificación de Requisitos de Software (SRS), los diagramas UML (contexto, clases, casos de uso), las historias de usuario, los criterios de aceptación y el análisis de requerimientos, está incluida en el documento técnico principal del proyecto y vinculada en el repositorio GitHub oficial.
 
+## Diagrama UML historias de usuario
+
+<img width="2000" height="200" alt="image" src="https://github.com/user-attachments/assets/444affbe-4fc0-4ba4-96ee-b27f78722341" />
+
 ## Autor:
 Juan David Jurado Paz
 
