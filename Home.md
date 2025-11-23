@@ -1,6 +1,8 @@
 # Aplicación Web para Préstamo de Equipos Deportivos
 ## Descripción del Proyecto
 
+(El código enviado en dos partes ya que git hub no me permitía porque eran muchos archivos)
+
 Este proyecto consiste en el desarrollo de una aplicación web institucional para la gestión integral del préstamo, reserva y devolución de equipos deportivos, diseñada para optimizar los procesos entre estudiantes, administradores y personal del área deportiva.
 
 El sistema permite:
